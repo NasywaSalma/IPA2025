@@ -1,0 +1,71 @@
+body {
+            background-image: url('../img/awal.jpg') ;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            min-height: 100vh;
+        }
+
+.card {
+    background-color: #d86487;
+    box-shadow: 0 0 20px rgba(88, 114, 82, 0.3);
+}
+
+
+.card:hover {
+    box-shadow: 0 0 0 7px rgba(153, 255, 130, 0.9);
+}
+
+.btn-success {
+    background-color: #ff7eb9 !important;
+    border-color: #ff7eb9 !important;
+}
+
+.btn-success:hover {
+    background-color: #ff5fa2 !important;
+    border-color: #ff5fa2 !important;
+}
+
+.form-label {
+    color: #f9cbd6;
+}
+
+/* Judul Login admin */
+.card h2 {
+    color: #f9cbd6;
+    font-weight: 700;
+}
+
+/* Label input (Username, Password, dll) */
+.form-label {
+    color: #f9cbd6;
+}
+
+.here {
+    text-decoration: none;
+    color: #f9cbd6;
+}
+
+.pendaftarn a {
+        text-decoration: none;
+        color: #eb99caff;
+    }
+
+    .here {
+        text-decoration: none;
+        color: #f9cbd6;
+    }
+
+    .here:hover {
+        color: #ac497aff;
+    }
+
+.logo {
+    display: block;
+    margin: 0 auto 1rem;
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 1px 1px 12px rgba(88, 114, 82, 0.9);
+}
