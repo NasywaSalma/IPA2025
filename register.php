@@ -69,7 +69,7 @@ if (isset($_POST['submit'])) {
                     <label for="password" class="form-label">Password:</label>
                     <input id="password" name="password" required type="password" class="form-control">
                 </div>
-                <button class="btn btn-success w-100" type="submit" data-aos="zoom-in" data-aos-delay="600" name="submit">Login</button>
+                <button class="btn btn-success w-100" type="submit" data-aos="zoom-in" data-aos-delay="600" name="submit">Register</button>
                 <div class="dang">already have an account? <a href="index.php">Login</a></div> 
             </form>
             <hr data-aos="fade-in" data-aos-delay="600">

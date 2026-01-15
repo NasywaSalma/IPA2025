@@ -53,7 +53,7 @@ if (isset($_POST['register'])) {
 <body >
     <div class="container d-flex align-items-center justify-content-center" style="min-height:100vh;">
         <div class="card p-4 shadow-lg" style="width: 22rem;" data-aos="fade-up" data-aos-duration="800" data-aos-easing="ease-in-out">
-            <h2 class="text-center mb-3" data-aos="fade-down" data-aos-delay="200">Login admin</h2>
+            <h2 class="text-center mb-3" data-aos="fade-down" data-aos-delay="200">Login</h2>
             <img src="img/logo.jpg" class="logo mb-3 mx-auto d-block rounded-circle shadow" alt="Logo" style="width:100px;" data-aos="zoom-in" data-aos-delay="400">
             <?php if (!empty($error)): ?>
                 <div class="alert alert-danger text-center py-2" data-aos="fade-in" data-aos-delay="200"><?= $error ?></div>
