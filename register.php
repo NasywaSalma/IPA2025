@@ -20,7 +20,7 @@ if (isset($_POST['submit'])) {
         )";
 
         mysqli_query($conn, $query);
-        header("Location: login.php");
+        header("Location: index.php");
         exit;
     }
 
